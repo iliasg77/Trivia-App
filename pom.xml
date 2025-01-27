@@ -51,6 +51,21 @@
         <artifactId>converter-gson</artifactId>
         <version>2.9.0</version>
     </dependency>
+    <dependency>
+    	<groupId>org.openjfx</groupId>
+    	<artifactId>javafx-controls</artifactId>
+    	<version>17.0.14</version>
+	</dependency>
+	<dependency>
+        <groupId>org.openjfx</groupId>
+        <artifactId>javafx-fxml</artifactId>
+        <version>17.0.14</version>
+    </dependency>
+    <dependency>
+    	<groupId>org.apache.commons</groupId>
+    	<artifactId>commons-text</artifactId>
+    	<version>1.10.0</version>
+	</dependency>
 
     <!-- OkHttp (προαιρετικό για debugging) -->
     <dependency>

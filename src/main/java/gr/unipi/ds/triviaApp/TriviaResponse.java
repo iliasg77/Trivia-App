@@ -28,5 +28,18 @@ public class TriviaResponse {
 	        public String getQuestion() { return question; }
 	        public String getCorrectAnswer() { return correct_answer; }
 	        public List<String> getIncorrectAnswers() { return incorrect_answers; }
+	        // Setters
+	        public void setQuestion(String question) {
+	            this.question = question;
+	        }
+
+	        public void setCorrectAnswer(String correctAnswer) {
+	            this.correct_answer = correctAnswer;
+	        }
+
+	        public void setIncorrectAnswers(List<String> incorrectAnswers) {
+	            this.incorrect_answers = incorrectAnswers;
+	        }
+	        
 	    }
 }
