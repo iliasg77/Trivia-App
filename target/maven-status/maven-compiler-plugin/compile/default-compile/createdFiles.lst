@@ -1,0 +1,7 @@
+gr\unipi\ds\triviaApp\App.class
+gr\unipi\ds\triviaApp\TriviaApi.class
+gr\unipi\ds\triviaApp\ui\TriviaGameApp.class
+gr\unipi\ds\triviaApp\TriviaResponse.class
+gr\unipi\ds\triviaApp\ApiClient.class
+gr\unipi\ds\triviaApp\TriviaResponse$Question.class
+gr\unipi\ds\triviaApp\ui\TriviaGameApp$1.class

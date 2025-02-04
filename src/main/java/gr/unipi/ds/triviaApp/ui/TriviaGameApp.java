@@ -261,7 +261,7 @@ public class TriviaGameApp extends Application {
         primaryStage.setScene(resultsScene);
     }
 
-    private int mapCategoryToId(String category) {
+    public int mapCategoryToId(String category) {
         switch (category) {
             case "General Knowledge": return 9;
             case "Science": return 17;
