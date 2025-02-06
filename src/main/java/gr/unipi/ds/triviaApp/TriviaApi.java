@@ -4,7 +4,7 @@ import retrofit2.Call;
 import retrofit2.http.GET;
 import retrofit2.http.Query;
 
-
+//endpoints tou request
 public interface TriviaApi {
 	@GET("api.php")
     Call<TriviaResponse> getQuestions(

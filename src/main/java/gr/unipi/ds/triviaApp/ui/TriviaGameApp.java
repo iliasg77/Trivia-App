@@ -83,7 +83,7 @@ public class TriviaGameApp extends Application {
         primaryStage.setScene(scene);
         primaryStage.show();
     }
-
+    //Apo auth th methodo stelnontai ta requests sto trivia database kai en sunexeia lambanontai oi apanthseis (swstes kai lathos)
     private void fetchQuestions(String category, String difficulty, String type, int amount, Stage primaryStage) {
         TriviaApi triviaApi = ApiClient.getRetrofitInstance().create(TriviaApi.class);
         Call<TriviaResponse> call = triviaApi.getQuestions(amount, mapCategoryToId(category), difficulty, type);
@@ -132,16 +132,16 @@ public class TriviaGameApp extends Application {
         correctAnswersCount = 0;
 
         //Dimiourgia tou kelidiou gia to maxScore pou perilamvanei katigoria, vathmo diskolias,tupo erwtisis kai arithmo erwtisewn
-        String paramsKey = generateParamsKey(category, difficulty, type, amount);
-        int storedMaxScore = maxScoresByParams.getOrDefault(paramsKey, 0);
+        //String paramsKey = generateParamsKey(category, difficulty, type, amount);
+        //int storedMaxScore = maxScoresByParams.getOrDefault(paramsKey, 0);
 
         //Emfanisi tou maxScore gia ton xristi
-        Label lblMaxScore = new Label("Max Score: " + storedMaxScore);
+        /*Label lblMaxScore = new Label("Max Score: " + storedMaxScore);
         lblMaxScore.setStyle("-fx-font-size: 14; -fx-font-weight: bold;");
 
         VBox gameLayout = new VBox(10);
         gameLayout.setPadding(new Insets(15));
-        gameLayout.getChildren().add(lblMaxScore);
+        gameLayout.getChildren().add(lblMaxScore);*/
 
         //Ypoloipi diadikasia gia tin emfanisi tis erwtisis
         showQuestion(primaryStage, category, difficulty, type);

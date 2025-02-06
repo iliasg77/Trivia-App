@@ -1,13 +1,14 @@
 package gr.unipi.ds.triviaApp;
 import java.util.List;
 
+//pojo
 public class TriviaResponse {
-	  private int response_code;
+	  //private int response_code;
 	    private List<Question> results;
 
-	    public int getResponseCode() {
-	        return response_code;
-	    }
+	    /*public int getResponseCode() {
+	        //return response_code;
+	    }*/
 
 	    public List<Question> getResults() {
 	        return results;

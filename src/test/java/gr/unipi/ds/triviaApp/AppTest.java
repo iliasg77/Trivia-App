@@ -26,7 +26,7 @@ public class AppTest {
         TriviaGameApp app = new TriviaGameApp(); 
 
         // Kathe kathogria antistoixei se kapoio sugkekrimeno ID, gia na steiloume api request sto open trivia database prepei na antistoixisoume to onoma thw kathgorias twn erwthsewn me to antistoixo ID etsi wste h open trivia sto response na mas steilei tis katallhles erwthseis-apanthseis
-        //Edw to test elegxei an h antistoixh kathgoria exei to swsto ID to opoio tha stalei mesw tou API request
+        //Edw to test elegxei an h antistoixh kathgoria exei to swsto ID to opoio tha stalei mesw tou API request, o elegxos ginetai sti methodo "mapCategoryToId"
         assertEquals(9, app.mapCategoryToId("General Knowledge"));
         assertEquals(17, app.mapCategoryToId("Science"));
         assertEquals(23, app.mapCategoryToId("History"));
