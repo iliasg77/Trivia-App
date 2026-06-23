@@ -131,18 +131,7 @@ public class TriviaGameApp extends Application {
         score = 0;
         correctAnswersCount = 0;
 
-        //Dimiourgia tou kelidiou gia to maxScore pou perilamvanei katigoria, vathmo diskolias,tupo erwtisis kai arithmo erwtisewn
-        //String paramsKey = generateParamsKey(category, difficulty, type, amount);
-        //int storedMaxScore = maxScoresByParams.getOrDefault(paramsKey, 0);
-
-        //Emfanisi tou maxScore gia ton xristi
-        /*Label lblMaxScore = new Label("Max Score: " + storedMaxScore);
-        lblMaxScore.setStyle("-fx-font-size: 14; -fx-font-weight: bold;");
-
-        VBox gameLayout = new VBox(10);
-        gameLayout.setPadding(new Insets(15));
-        gameLayout.getChildren().add(lblMaxScore);*/
-
+      
         //Ypoloipi diadikasia gia tin emfanisi tis erwtisis
         showQuestion(primaryStage, category, difficulty, type);
     }
